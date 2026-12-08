@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    TLS hardening:
+    * Cleartext (HTTP / WS) is forbidden everywhere.
+    * Market-data hosts are pinned to the SPKI of the Amazon issuing chain (intermediate + root)
+      plus the current leaf, so a rogue / user-installed CA cannot intercept traffic.
+    * Pins carry an expiration so an outdated build fails open to normal CA validation instead of
+      bricking the app after a certificate rotation.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">data-api.binance.vision</domain>
+        <domain includeSubdomains="false">data-stream.binance.vision</domain>
+        <pin-set expiration="2027-12-31">
+            <!-- Amazon Root CA 1 -->
+            <pin digest="SHA-256">++MBgDH5WGvL9Bcn5Be30cRcL0f5O+NyoXuWtQdX1aI=</pin>
+            <!-- Amazon RSA 2048 M01 (intermediate) -->
+            <pin digest="SHA-256">DxH4tt40L+eduF6szpY6TONlxhZhBd+pJ9wbHlQ2fuw=</pin>
+            <!-- *.binance.vision (leaf) -->
+            <pin digest="SHA-256">JNLtUB7spNN4Y10o3/p3kX/ksvhEV55uHfpAMpZmPeg=</pin>
+        </pin-set>
+    </domain-config>
+</network-security-config>

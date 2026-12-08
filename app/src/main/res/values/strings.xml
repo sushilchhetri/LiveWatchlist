@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">LiveWatchlist</string>
+
+    <!-- Watchlist -->
+    <string name="watchlist_greeting">Markets</string>
+    <string name="watchlist_title">Live Watchlist</string>
+    <string name="watchlist_spotlight">Spotlight</string>
+    <string name="watchlist_filter_all">All</string>
+    <string name="watchlist_filter_gainers">Gainers</string>
+    <string name="watchlist_filter_losers">Losers</string>
+    <string name="watchlist_empty_filter">No instruments match this filter right now.</string>
+    <string name="watchlist_quote_currency">USDT</string>
+    <string name="watchlist_high_low">H %1$s · L %2$s</string>
+    <string name="watchlist_last_24h">24h</string>
+
+    <!-- Connection -->
+    <string name="connection_live">Live</string>
+    <string name="connection_connecting">Connecting</string>
+    <string name="connection_reconnecting">Reconnecting</string>
+    <string name="connection_offline">Offline</string>
+
+    <!-- Security -->
+    <string name="security_integrity_warning">This device appears rooted or modified. For your security, avoid using financial apps on it.</string>
+    <string name="security_encrypted_badge">End-to-end TLS · Encrypted storage</string>
+
+    <!-- Background ticker -->
+    <string name="background_ticker_enable">Turn on background live ticker</string>
+    <string name="background_ticker_disable">Turn off background live ticker</string>
+    <string name="background_ticker_enabled_message">Live ticker will keep running in your notifications</string>
+    <string name="background_ticker_disabled_message">Background live ticker turned off</string>
+    <string name="background_ticker_permission_denied">Allow notifications to use the background live ticker</string>
+    <string name="notification_channel_name">Live price ticker</string>
+    <string name="notification_channel_description">Ongoing live prices while the background ticker is enabled</string>
+    <string name="notification_title">Live watchlist</string>
+    <string name="notification_waiting">Waiting for live prices…</string>
+    <string name="notification_public_text">Live prices hidden on lock screen</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>

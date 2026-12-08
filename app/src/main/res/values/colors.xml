@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_burgundy">#FF97144D</color>
+    <color name="brand_burgundy_dark">#FF5E0B32</color>
+    <color name="surface_cream">#FFFAF7F4</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
